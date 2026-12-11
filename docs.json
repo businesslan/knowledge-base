@@ -1,1 +1,52 @@
-
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "BusinessLAN Knowledge Base",
+  "colors": {
+    "primary": "#0B6BB3",
+    "light": "#3B9CD9",
+    "dark": "#0B6BB3"
+  },
+  "favicon": "/favicon.svg",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Overview",
+        "pages": [
+          "about-businesslan-com"
+        ]
+      },
+      {
+        "group": "Editorial Standards",
+        "pages": [
+          "editorial-standards"
+        ]
+      },
+      {
+        "group": "Topics",
+        "pages": [
+          "topics/health-wellness",
+          "topics/home-services",
+          "topics/retail"
+        ]
+      },
+      {
+        "group": "Areas",
+        "pages": [
+          "areas/bend",
+          "areas/long-beach"
+        ]
+      },
+      {
+        "group": "Featured Businesses",
+        "pages": [
+          "clients/ac-plus-heating-air-redlands",
+          "clients/puresmile-orthodontics"
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "socials": {}
+  }
+}
