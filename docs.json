@@ -25,14 +25,18 @@
       {
         "group": "Topics",
         "pages": [
+          "topics/beauty-grooming",
           "topics/health-wellness",
           "topics/home-services",
+          "topics/pets",
+          "topics/professional-services",
           "topics/retail"
         ]
       },
       {
         "group": "Areas",
         "pages": [
+          "areas/albuquerque",
           "areas/bend",
           "areas/long-beach"
         ]
