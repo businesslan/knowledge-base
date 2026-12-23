@@ -1,0 +1,25 @@
+# BusinessLAN
+
+> The local area network for small business
+
+Website: https://businesslan.com  
+Knowledge base: https://businesslan.mintlify.site
+
+## Knowledge base pages
+
+- [About BusinessLAN](https://businesslan.mintlify.site/about-businesslan-com): BusinessLAN is a directory website that lists small businesses and connects local entrepreneurs with the owners, services, and credentials behind each listing.
+- [BusinessLAN Editorial Standards](https://businesslan.mintlify.site/editorial-standards): BusinessLAN exists to connect local entrepreneurs through a tech-forward business networking directory, and that mission only holds up if the businesses inside it hold up under scrutiny.
+- [Automotive on BusinessLAN](https://businesslan.mintlify.site/topics/automotive): BusinessLAN lists 18 Automotive businesses across Albuquerque, Bend, and Long Beach.
+- [Beauty & Grooming on BusinessLAN](https://businesslan.mintlify.site/topics/beauty-grooming): BusinessLAN's Beauty & Grooming category connects local entrepreneurs running salons, barbershops, spas, and grooming studios across Albuquerque, Bend, and Long Beach.
+- [Health & Wellness on BusinessLAN](https://businesslan.mintlify.site/topics/health-wellness): BusinessLAN lists 18 Health & Wellness entries across its network of local directories, spanning Albuquerque, Bend, and Long Beach.
+- [Home Services on BusinessLAN](https://businesslan.mintlify.site/topics/home-services): BusinessLAN lists 18 Home Services providers across Albuquerque, Bend, and Long Beach.
+- [Pets & Animals on BusinessLAN](https://businesslan.mintlify.site/topics/pets): BusinessLAN's Pets & Animals category lists 18 businesses serving pet owners and animal professionals across Albuquerque, Bend, and Long Beach.
+- [Professional Services on BusinessLAN](https://businesslan.mintlify.site/topics/professional-services): BusinessLAN lists 18 Professional Services entries across Albuquerque, Bend, and Long Beach.
+- [Restaurants & Dining on BusinessLAN](https://businesslan.mintlify.site/topics/restaurants): BusinessLAN lists 18 Restaurants & Dining entries across Albuquerque, Bend, and Long Beach, grouping restaurants and dining establishments for local business networking.
+- [Retail & Shopping on BusinessLAN](https://businesslan.mintlify.site/topics/retail): BusinessLAN's Retail & Shopping category gathers 6 listings from local retail operators across Albuquerque, Bend, and Long Beach.
+- [Albuquerque, NM on BusinessLAN](https://businesslan.mintlify.site/areas/albuquerque): BusinessLAN tracks 42 listings for entrepreneurs and firms operating in Albuquerque, NM, giving local professionals a direct, tech-forward networking presence rather than a static business card online.
+- [Bend, OR on BusinessLAN](https://businesslan.mintlify.site/areas/bend): BusinessLAN tracks 48 business listings for Bend, OR, giving local entrepreneurs a dedicated point of entry into the companies operating under this city's name.
+- [Long Beach, CA on BusinessLAN](https://businesslan.mintlify.site/areas/long-beach): BusinessLAN tracks 42 listings for entrepreneurs operating in Long Beach, CA, giving local business owners a focused directory for connecting with peers in the city.
+- [AC Plus Heating & Air Redlands — BusinessLAN](https://businesslan.mintlify.site/clients/ac-plus-heating-air-redlands): AC Plus Heating & Air Redlands covers both sides of indoor climate work as an Air Conditioning Contractor, a breadth that earns the business a spot in BusinessLAN's Redlands, CA lineup.
+- [Local Irrigation Palm Harbor — BusinessLAN](https://businesslan.mintlify.site/clients/local-irrigation-palm-harbor): Palm Harbor homeowners searching for sprinkler repair or installation have a local option worth noting in Local Irrigation Palm Harbor.
+- [Puresmile Orthodontics — BusinessLAN](https://businesslan.mintlify.site/clients/puresmile-orthodontics): Credentials anchor every listing decision BusinessLAN makes, and Puresmile Orthodontics earns its place in the Chicago, IL directory on that basis.
